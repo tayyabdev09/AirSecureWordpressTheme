@@ -99,6 +99,7 @@ $areas = array(
           </div>
         </div>
       </li>
+      <li class="nav-item"><a href="<?php echo esc_url( home_url( '/heating-and-cooling-products/' ) ); ?>" class="nav-link">Products<span class="nav-underline"></span></a></li>
       <li class="nav-item"><a href="<?php echo esc_url( home_url( '/blog/' ) ); ?>" class="nav-link">Blog<span class="nav-underline"></span></a></li>
       <li class="nav-item"><a href="<?php echo esc_url( home_url( '/contact-us/' ) ); ?>" class="nav-link">Contact Us<span class="nav-underline"></span></a></li>
     </ul>

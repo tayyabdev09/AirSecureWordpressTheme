@@ -44,9 +44,12 @@ a { text-decoration: none; color: inherit; }
 ul { list-style: none; }
 p{text-align: justify;}
 img { display: block; max-width: 100%; }
+.text-center{text-align: center;}
 
 .container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
 .section { padding: 96px 0; position: relative; overflow: hidden; }
+.pt-0{padding-top: 0px;}
+.pb-0{padding-bottom: 0px;}
 .text-white { color: #fff !important; }
 .text-white-80 { color: rgba(255,255,255,0.8) !important; }
 .text-gradient { background: linear-gradient(120deg, #0a2a6b, #2546d4); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
