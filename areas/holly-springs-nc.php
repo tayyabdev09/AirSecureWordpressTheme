@@ -91,7 +91,7 @@ get_header();
       <div class="svc-row fade-up">
         <div class="svc-content">
           <h3 class="svc-heading">
-            <a href="<?php echo esc_url( home_url( '/services/heating-services/' ) ); ?>">Heating Services in <span class="text-gradient">Holly Springs, NC</span></a>
+            <a href="<?php echo esc_url( home_url( '/services/24-hour-emergency-heating-service/' ) ); ?>">Heating Services in <span class="text-gradient">Holly Springs, NC</span></a>
           </h3>
           <p class="svc-desc-p">Keep your home safe, cozy, and warm through the coldest winter nights. Our certified technicians troubleshoot all heating system issues quickly, restoring warmth to your living spaces without delay.</p>
           <p class="svc-desc-p">We specialize in heat pump repairs, furnace tune-ups, and complete system upgrades. Protect your household with a highly efficient heating installation designed to last for many winters to come.</p>
@@ -125,7 +125,7 @@ get_header();
           <p class="svc-desc-p">High humidity can cause mold and poor comfort in your home. Our custom dehumidifier solutions balance moisture levels, creating a fresh, healthy, and pristine indoor environment for everyone.</p>
         </div>
         <div class="svc-image-wrap">
-          <img src="https://airsecureinc.net/wp-content/uploads/2026/07/Home-Dehumidifiers.jpg>" alt="Indoor Air Quality Solutions in Holly Springs NC" class="svc-img" />
+          <img src="https://airsecureinc.net/wp-content/uploads/2026/07/Home-Dehumidifiers.jpg" alt="Indoor Air Quality Solutions in Holly Springs NC" class="svc-img" />
         </div>
       </div>
 

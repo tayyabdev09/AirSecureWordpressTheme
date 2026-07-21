@@ -2,6 +2,21 @@
 get_header(); 
 ?>
 
+<style>
+/* Visually hidden h1 for SEO — JS replaces #heroText innerHTML on load */
+.seo-h1 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+</style>
+
 <section class="hero" id="home">
   <div class="hero-slides" id="heroSlides">
     <div class="hero-slide active" style="background-image:url('https://media.base44.com/images/public/6a57b412d0e8c746582ec321/a430a1bef_generated_b4abacdf.png')"></div>
@@ -13,7 +28,9 @@ get_header();
 
   <div class="container hero-content">
     <div class="hero-text" id="heroText">
-      </div>
+      <!-- SEO: static h1 for crawlers; JS replaces this container content on load -->
+      <h1 class="seo-h1">Reliable Heating &amp; Cooling Experts Nearby</h1>
+    </div>
   </div>
 
   <button class="hero-arrow hero-arrow-left" id="heroPrev" aria-label="Previous slide">
@@ -211,7 +228,7 @@ get_header();
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-red"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
           (919) 535-8442
         </a>
-        <a href="<?php echo home_url('/contact-us')?>" class="btn-glass">Contact Us</a>
+        <a href="<?php echo home_url('/contact-us/')?>" class="btn-glass">Contact Us</a>
       </div>
       <div class="emergency-trust">
         <span class="emergency-trust-item"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-red-light"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 24/7 Availability</span>

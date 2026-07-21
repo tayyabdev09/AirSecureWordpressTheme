@@ -93,7 +93,7 @@ get_header();
       <div class="svc-row fade-up">
         <div class="svc-content">
           <h3 class="svc-heading">
-            <a href="<?php echo esc_url( home_url( '/services/heating-services/' ) ); ?>">Heating Services in <span class="text-gradient">Willow Springs, NC</span></a>
+            <a href="<?php echo esc_url( home_url( '/services/24-hour-emergency-heating-service/' ) ); ?>">Heating Services in <span class="text-gradient">Willow Springs, NC</span></a>
           </h3>
           <p class="svc-desc-p">Keep your home safe, cozy, and warm through the coldest winter nights. Our certified technicians troubleshoot all heating system issues quickly, restoring warmth to your living spaces without delay.</p>
           <p class="svc-desc-p">We specialize in heat pump repairs, furnace tune-ups, and complete system upgrades. Protect your household with a highly efficient heating installation designed to last for many winters to come.</p>
@@ -121,7 +121,7 @@ get_header();
       <div class="svc-row fade-up">
         <div class="svc-content">
           <h3 class="svc-heading">
-            <a href="<?php echo esc_url( home_url( '/services/indoor-air-quality-solutions/' ) ); ?>">Indoor Air Quality Solutions in <span class="text-gradient">Willow Springs, NC</span></a>
+            <a href="<?php echo esc_url( home_url( '/services/indoor-air-quality-iaq-solutions/' ) ); ?>">Indoor Air Quality Solutions in <span class="text-gradient">Willow Springs, NC</span></a>
           </h3>
           <p class="svc-desc-p">Breathe easier with our state-of-the-art indoor air quality upgrades. We install whole-home air purifiers, advanced filtration systems, and UV lights to capture harmful pollutants, allergens, and airborne bacteria.</p>
           <p class="svc-desc-p">High humidity can cause mold and poor comfort in your home. Our custom dehumidifier solutions balance moisture levels, creating a fresh, healthy, and pristine indoor environment for everyone.</p>
