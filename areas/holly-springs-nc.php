@@ -320,8 +320,6 @@ get_header();
         Garner, NC</a>
         <a href="<?php echo esc_url( home_url( '/areas-we-serve/hillsborough-nc/' ) ); ?>" style="padding:10px 18px;border-radius:12px;background:#f1f5f9;color:var(--slate-700);font-family:var(--font-heading);font-size:13px;font-weight:600;transition:all 0.2s;border:1px solid #e2e8f0;" onmouseover="this.style.background='#eff6ff';this.style.borderColor='#bfdbfe';this.style.color='#1d4ed8'" onmouseout="this.style.background='#f1f5f9';this.style.borderColor='#e2e8f0';this.style.color='var(--slate-700)'">
         Hillsborough, NC</a>
-        <a href="<?php echo esc_url( home_url( '/areas-we-serve/holly-springs-nc/' ) ); ?>" style="padding:10px 18px;border-radius:12px;background:#f1f5f9;color:var(--slate-700);font-family:var(--font-heading);font-size:13px;font-weight:600;transition:all 0.2s;border:1px solid #e2e8f0;" onmouseover="this.style.background='#eff6ff';this.style.borderColor='#bfdbfe';this.style.color='#1d4ed8'" onmouseout="this.style.background='#f1f5f9';this.style.borderColor='#e2e8f0';this.style.color='var(--slate-700)'">
-        Holly Springs, NC</a>
       <a href="<?php echo esc_url( home_url( '/areas-we-serve/' ) ); ?>" style="padding:10px 18px;border-radius:12px;background:linear-gradient(135deg,#0a2a6b,#2546d4);color:#fff;font-family:var(--font-heading);font-size:13px;font-weight:600;">View All Areas →</a>
     </div>
   </div>
