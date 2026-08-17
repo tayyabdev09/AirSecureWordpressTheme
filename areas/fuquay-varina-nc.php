@@ -77,7 +77,7 @@ get_header();
       <div class="svc-row fade-up">
         <div class="svc-content">
           <h3 class="svc-heading">
-            <a href="<?php echo esc_url( home_url( '/services/air-conditioning-services/' ) ); ?>">Air Conditioning Services in <span class="text-gradient">Fuquay-Varina, NC</span></a>
+            <a href="<?php echo esc_url( home_url( '/services/air-conditioning-services/' ) ); ?>">Air Conditioning Services</a> in <span class="text-gradient">Fuquay-Varina, NC</span>
           </h3>
           <p class="svc-desc-p">Beat the intense North Carolina summer heat with our premium cooling solutions. We specialize in diagnosing complex issues, fixing leaks rapidly, and keeping your air conditioner running smoothly.</p>
           <p class="svc-desc-p">When repairs aren’t enough, we offer energy-efficient system replacements customized for your home. Trust our expert technicians to install a dependable new system that keeps your family cool and comfortable.</p>
@@ -91,7 +91,7 @@ get_header();
       <div class="svc-row fade-up">
         <div class="svc-content">
           <h3 class="svc-heading">
-            <a href="<?php echo esc_url( home_url( '/services/24-hour-emergency-heating-service/' ) ); ?>">Heating Services in <span class="text-gradient">Fuquay-Varina, NC</span></a>
+            <a href="<?php echo esc_url( home_url( '/services/24-hour-emergency-heating-service/' ) ); ?>">Heating Services</a> in <span class="text-gradient">Fuquay-Varina, NC</span>
           </h3>
           <p class="svc-desc-p">Keep your home safe, cozy, and warm through the coldest winter nights. Our certified technicians troubleshoot all heating system issues quickly, restoring warmth to your living spaces without delay.</p>
           <p class="svc-desc-p">We specialize in heat pump repairs, furnace tune-ups, and complete system upgrades. Protect your household with a highly efficient heating installation designed to last for many winters to come.</p>
@@ -105,7 +105,7 @@ get_header();
       <div class="svc-row fade-up">
         <div class="svc-content">
           <h3 class="svc-heading">
-            <a href="<?php echo esc_url( home_url( '/services/hvac-maintenance-tune-up-service/' ) ); ?>">HVAC Maintenance & Tune-Ups in <span class="text-gradient">Fuquay-Varina, NC</span></a>
+            <a href="<?php echo esc_url( home_url( '/services/hvac-maintenance-tune-up-service/' ) ); ?>">HVAC Maintenance & Tune-Ups</a> in <span class="text-gradient">Fuquay-Varina, NC</span>
           </h3>
           <p class="svc-desc-p">Prevent costly emergency breakdowns with our scheduled seasonal maintenance plans. We carefully inspect electrical connections, clean dirty coils, and optimize performance before extreme weather places strain on your system.</p>
           <p class="svc-desc-p">Investing in regular maintenance extends equipment lifespan and lowers monthly utility bills. Experience peace of mind knowing your cooling and heating systems are fully optimized by professional, local technicians.</p>
@@ -119,7 +119,7 @@ get_header();
       <div class="svc-row fade-up">
         <div class="svc-content">
           <h3 class="svc-heading">
-            <a href="<?php echo esc_url( home_url( '/services/indoor-air-quality-iaq-solutions/' ) ); ?>">Indoor Air Quality Solutions in <span class="text-gradient">Fuquay-Varina, NC</span></a>
+            <a href="<?php echo esc_url( home_url( '/services/indoor-air-quality-iaq-solutions/' ) ); ?>">Indoor Air Quality Solutions</a> in <span class="text-gradient">Fuquay-Varina, NC</span>
           </h3>
           <p class="svc-desc-p">Breathe easier with our state-of-the-art indoor air quality upgrades. We install whole-home air purifiers, advanced filtration systems, and UV lights to capture harmful pollutants, allergens, and airborne bacteria.</p>
           <p class="svc-desc-p">High humidity can cause mold and poor comfort in your home. Our custom dehumidifier solutions balance moisture levels, creating a fresh, healthy, and pristine indoor environment for everyone.</p>
@@ -133,7 +133,7 @@ get_header();
       <div class="svc-row fade-up">
         <div class="svc-content">
           <h3 class="svc-heading">
-            <a href="<?php echo esc_url( home_url( '/services/commercial-hvac-repair/' ) ); ?>">Commercial HVAC Services in <span class="text-gradient">Fuquay-Varina, NC</span></a>
+            <a href="<?php echo esc_url( home_url( '/services/commercial-hvac-repair/' ) ); ?>">Commercial HVAC Services</a> in <span class="text-gradient">Fuquay-Varina, NC</span>
           </h3>
           <p class="svc-desc-p">Protect your business operations with our reliable commercial heating and cooling services. We understand that system downtime impacts your bottom line, which is why we respond with rapid diagnostics.</p>
           <p class="svc-desc-p">From customized commercial maintenance agreements to massive rooftop unit installations, we scale to match your business needs. Partner with local experts who keep your employees and customers perfectly comfortable.</p>
@@ -147,7 +147,7 @@ get_header();
       <div class="svc-row fade-up">
         <div class="svc-content">
           <h3 class="svc-heading">
-            <a href="<?php echo esc_url( home_url( '/services/furnace-repair-service/' ) ); ?>">Furnace Repair Service in <span class="text-gradient">Fuquay-Varina, NC</span></a>
+            <a href="<?php echo esc_url( home_url( '/services/furnace-repair-service/' ) ); ?>">Furnace Repair Service</a> in <span class="text-gradient">Fuquay-Varina, NC</span>
           </h3>
           <p class="svc-desc-p">Do not suffer in the freezing cold when your heating system stops working. Our technicians provide prompt furnace diagnostics and reliable repairs for both gas and electric heating units.</p>
           <p class="svc-desc-p">We prioritize your safety by checking for dangerous carbon monoxide leaks and faulty wiring. Count on our dependable team for urgent emergency service on those freezing North Carolina nights.</p>

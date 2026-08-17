@@ -18,7 +18,7 @@ get_header();
       <a href="<?php echo esc_url( home_url( '/services/' ) ); ?>">Services</a><span class="breadcrumb-sep">›</span>
       <span>Air Conditioning Services</span>
     </nav>
-    <h1>Expert Air Conditioning Services in Cary, NC</h1>
+    <h1>Expert Air Conditioning Services in All NC Cities & Areas</h1>
     <p class="page-hero-sub">Air Secure Co., LLC provides complete air conditioning repair, installation, and tune-up services in Cary, Raleigh, Apex, and all Triangle NC communities. Call (919) 535-8442.</p>
     <div class="page-hero-actions">
       <a href="tel:9195358442" class="btn-red btn-large">

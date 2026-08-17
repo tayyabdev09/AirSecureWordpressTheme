@@ -40,14 +40,13 @@ get_header();
           <img src="https://airsecureinc.net/wp-content/uploads/2025/12/asdsad.jpeg?w=800&q=80?w=600&q=80" alt="Air Conditioning Services" loading="lazy" />
         </div>
         <div class="service-listing-body">
-          <h3>Air Conditioning Services</h3>
+          <a href="<?php echo esc_url( home_url( '/services/air-conditioning-service/' ) ); ?>" style="margin-top:24px;"><h3>Air Conditioning Services</h3></a>
           <p>Keep your home cool and comfortable through the hottest North Carolina summers. Air Secure provides complete air conditioning repairs, new system installations, and precision tune-ups for all major AC brands.</p>
           <div class="service-listing-tags">
             <span class="service-tag">AC Repair</span>
             <span class="service-tag">Installation</span>
             <span class="service-tag">24/7 Service</span>
           </div>
-          <a href="<?php echo esc_url( home_url( '/services/air-conditioning-service/' ) ); ?>" class="btn-primary" style="margin-top:24px;">Learn More <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
         </div>
       </div>
 
@@ -56,14 +55,13 @@ get_header();
           <img src="https://airsecureinc.net/wp-content/uploads/2025/12/HVAC-Maintenance-Tune-Ups-2.jpg?w=600&q=80" alt="HVAC Maintenance & Tune-Ups" loading="lazy" />
         </div>
         <div class="service-listing-body">
-          <h3>HVAC Maintenance & Tune-Ups</h3>
+           <a href="<?php echo esc_url( home_url( '/services/hvac-maintenance-tune-up-service/' ) ); ?>" style="margin-top:24px;"><h3>HVAC Maintenance & Tune-Ups</h3></a>
           <p>Regular HVAC maintenance extends equipment life, improves efficiency, and prevents costly breakdowns. Our certified technicians perform thorough inspections, cleanings, and system adjustments designed to keep your equipment running at peak performance year-round.</p>
           <div class="service-listing-tags">
             <span class="service-tag">Preventive Care</span>
             <span class="service-tag">Tune-Up</span>
             <span class="service-tag">24/7 Service</span>
           </div>
-          <a href="<?php echo esc_url( home_url( '/services/hvac-maintenance-tune-up-service/' ) ); ?>" class="btn-primary" style="margin-top:24px;">Learn More <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
         </div>
       </div>
 
@@ -72,14 +70,13 @@ get_header();
           <img src="https://airsecureinc.net/wp-content/uploads/2026/07/Heating-Services.jpg?w=600&q=80" alt="Heating Services" loading="lazy" />
         </div>
         <div class="service-listing-body">
-          <h3>Heating Services</h3>
+          <a href="<?php echo esc_url( home_url( '/services/24-hour-emergency-heating-service/' ) ); ?>" style="margin-top:24px;"><h3>Heating Services</h3></a>
           <p>From furnace repairs to heat pump installations, Air Secure delivers reliable heating solutions that keep your family warm even during the coldest Triangle winters. Our heating experts diagnose and resolve problems fast.</p>
           <div class="service-listing-tags">
             <span class="service-tag">Furnace</span>
             <span class="service-tag">Heat Pump</span>
             <span class="service-tag">24/7 Service</span>
           </div>
-          <a href="<?php echo esc_url( home_url( '/services/24-hour-emergency-heating-service/' ) ); ?>" class="btn-primary" style="margin-top:24px;">Learn More <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
         </div>
       </div>
 
@@ -88,14 +85,13 @@ get_header();
           <img src="https://airsecureinc.net/wp-content/uploads/2026/07/air-purifier.jpg?w=600&q=80" alt="Indoor Air Quality (IAQ) Solutions" loading="lazy" />
         </div>
         <div class="service-listing-body">
-          <h3>Indoor Air Quality (IAQ) Solutions</h3>
+          <a href="<?php echo esc_url( home_url( '/services/indoor-air-quality-iaq-solutions/' ) ); ?>"><h3>Indoor Air Quality (IAQ) Solutions</h3></a>
           <p>Poor indoor air quality affects health, sleep, and comfort. Air Secure installs air purifiers, UV germicidal lights, whole-home dehumidifiers, and advanced filtration systems to create a healthier indoor environment.</p>
           <div class="service-listing-tags">
             <span class="service-tag">Air Purifiers</span>
             <span class="service-tag">UV Lights</span>
             <span class="service-tag">24/7 Service</span>
           </div>
-          <a href="<?php echo esc_url( home_url( '/services/indoor-air-quality-iaq-solutions/' ) ); ?>" class="btn-primary" style="margin-top:24px;">Learn More <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
         </div>
       </div>
 
@@ -104,30 +100,27 @@ get_header();
           <img src="https://airsecureinc.net/wp-content/uploads/2025/12/cca-body-furnace-02.webp?w=600&q=80" alt="Commercial HVAC Services" loading="lazy" />
         </div>
         <div class="service-listing-body">
-          <h3>Commercial HVAC Services</h3>
+          <a href="<?php echo esc_url( home_url( '/services/commercial-hvac-repair/' ) ); ?>"><h3>Commercial HVAC Services</h3></a>
           <p>Commercial HVAC systems demand specialized expertise. Air Secure provides comprehensive commercial HVAC maintenance, emergency repairs, and system replacements designed to minimize downtime and protect your business operations.</p>
           <div class="service-listing-tags">
             <span class="service-tag">Rooftop Units</span>
             <span class="service-tag">Commercial</span>
             <span class="service-tag">24/7 Service</span>
           </div>
-          <a href="<?php echo esc_url( home_url( '/services/commercial-hvac-repair/' ) ); ?>" class="btn-primary" style="margin-top:24px;">Learn More <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
         </div>
       </div>
 
       <div class="service-listing-card fade-up">
         <div class="service-listing-img">
-          <img src="https://airsecureinc.net/wp-content/uploads/2025/12/Furnace-Repair-Oakville-Trust-Us-for-Expert-Repairs.jpg?w=600&q=80" alt="Furnace Repair Service" loading="lazy" />
         </div>
         <div class="service-listing-body">
-          <h3>Furnace Repair Service</h3>
+          <a href="<?php echo esc_url( home_url( '/services/furnace-repair-service/' ) ); ?>"><h3>Furnace Repair Service</h3></a>
           <p>A failing furnace is a safety risk and a comfort crisis. Our furnace repair specialists diagnose gas, electric, and heat pump furnaces quickly, delivering reliable fixes that restore safe, efficient heat without unnecessary delays.</p>
           <div class="service-listing-tags">
             <span class="service-tag">Diagnostics</span>
             <span class="service-tag">Emergency</span>
             <span class="service-tag">24/7 Service</span>
           </div>
-          <a href="<?php echo esc_url( home_url( '/services/furnace-repair-service/' ) ); ?>" class="btn-primary" style="margin-top:24px;">Learn More <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
         </div>
       </div>
     </div>

@@ -19,7 +19,7 @@ get_header();
       <a href="<?php echo esc_url( home_url( '/services/' ) ); ?>">Services</a><span class="breadcrumb-sep">›</span>
       <span>Furnace Repair Service</span>
     </nav>
-    <h1>Expert Furnace Repair Service in Cary, NC Fast, Reliable, 24/7</h1>
+    <h1>Expert Furnace Repair Service in All NC Cities & Areas</h1>
     <p class="page-hero-sub">Air Secure Co., LLC provides expert furnace repair for gas and electric furnaces in Cary, Raleigh, and all of Wake County. 24/7 emergency service. Call (919) 535-8442.</p>
     <div class="page-hero-actions">
       <a href="tel:9195358442" class="btn-red btn-large">

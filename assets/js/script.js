@@ -149,18 +149,19 @@ if (trustMarquee) {
 const servicesGrid = document.getElementById('servicesGrid');
 if (servicesGrid) {
   servicesGrid.innerHTML = SERVICES.map(s => `
-    <a href="${s.href}" class="service-card">
-      <div class="service-card-bg" style="background-image:url('${s.image}')"></div>
-      <div class="service-card-overlay"></div>
-      <div class="service-card-body">
-        <div class="service-card-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${s.icon}</svg>
-        </div>
+    <div class="service-card">
+    <div class="service-card-bg" style="background-image:url('${s.image}')"></div>
+    <div class="service-card-overlay"></div>
+    <div class="service-card-body">
+    <div class="service-card-icon">
+    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${s.icon}</svg>
+    </div>
+    <a href="${s.href}">
         <h3>${s.title}</h3>
+        </a>
         <p>${s.desc}</p>
-        <span class="service-card-link">Read More ${ARROW_SVG}</span>
       </div>
-    </a>
+      </div>
   `).join('');
 }
 

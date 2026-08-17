@@ -20,7 +20,7 @@ get_header();
       <a href="<?php echo esc_url( home_url( '/services/' ) ); ?>">Services</a><span class="breadcrumb-sep">›</span>
       <span>Indoor Air Quality (IAQ) Solutions</span>
     </nav>
-    <h1>Indoor Air Quality Solutions in Cary, NC Breathe Cleaner, Live Healthier</h1>
+    <h1>Indoor Air Quality Solutions in All NC Cities & Areas</h1>
     <p class="page-hero-sub">Air Secure Co., LLC installs air purifiers, UV lights, dehumidifiers, and advanced filtration systems improving indoor air quality throughout Wake County, NC. Call (919) 535-8442.</p>
     <div class="page-hero-actions">
       <a href="tel:9195358442" class="btn-red btn-large">

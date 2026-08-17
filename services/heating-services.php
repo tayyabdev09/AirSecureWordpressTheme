@@ -19,7 +19,7 @@ get_header();
       <a href="<?php echo esc_url( home_url( '/services/' ) ); ?>">Services</a><span class="breadcrumb-sep">›</span>
       <span>Heating Services</span>
     </nav>
-    <h1>Expert Heating Services in Cary, NC Furnaces, Heat Pumps & More</h1>
+    <h1>Expert Heating Services, Furnaces, Heat Pumps & More in All NC Cities & Areas</h1>
     <p class="page-hero-sub">Air Secure Co., LLC provides expert heating repair, installation, and maintenance in Cary, Raleigh, and the Triangle. Gas furnaces, heat pumps, and emergency heating service. Call (919) 535-8442.</p>
     <div class="page-hero-actions">
       <a href="tel:9195358442" class="btn-red btn-large">
